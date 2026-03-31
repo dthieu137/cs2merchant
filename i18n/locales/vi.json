@@ -1,0 +1,74 @@
+{
+  "sidebar": {
+    "brand": "CS2 Price",
+    "balance": "Số dư",
+    "user": "Người dùng",
+    "logOut": "Đăng xuất"
+  },
+  "nav": {
+    "dashboard": "Tổng quan",
+    "sellSkins": "Bán Skin",
+    "sales": "Lịch sử bán",
+    "priceList": "Bảng giá",
+    "wallet": "Ví",
+    "payouts": "Thanh toán",
+    "settings": "Cài đặt"
+  },
+  "input": {
+    "title": "Bán Skin của bạn",
+    "description": "Nhập Steam Trade URL để xem giá trị các item trong kho.",
+    "tradeUrlLabel": "Steam Trade URL",
+    "tradeUrlPlaceholder": "https://steamcommunity.com/tradeoffer/new/?partner=...&token=...",
+    "saveDefault": "Lưu làm Trade URL mặc định",
+    "getQuote": "Xem giá"
+  },
+  "results": {
+    "tab": "Báo giá",
+    "title": "Chọn Item",
+    "subtitle": "Chọn các item bạn muốn bán.",
+    "back": "Quay lại",
+    "exportCsv": "Xuất: CSV",
+    "noItems": "Không có item nào được chấp nhận",
+    "noItemsDesc": "Không có item nào trong Trade URL này được chấp nhận.",
+    "searchPlaceholder": "Tìm kiếm item...",
+    "sortHighLow": "Giá: Cao đến thấp",
+    "sortLowHigh": "Giá: Thấp đến cao",
+    "deselectAll": "Bỏ chọn tất cả",
+    "noSearchResults": "Không tìm thấy item nào.",
+    "itemsSelected": "item đã chọn",
+    "marketPrice": "Giá thị trường",
+    "totalOffer": "Tổng báo giá",
+    "continue": "Tiếp tục"
+  },
+  "table": {
+    "image": "Ảnh",
+    "item": "Item",
+    "offer": "Báo giá",
+    "market": "Thị trường",
+    "notEligible": "Không đủ điều kiện"
+  },
+  "pricingList": {
+    "title": "Bảng giá",
+    "subtitle": "Xem giá bán hiện tại cho tất cả các item.",
+    "searchPlaceholder": "Tìm kiếm item...",
+    "sortNameAsc": "Tên: A → Z",
+    "sortNameDesc": "Tên: Z → A",
+    "sortHighLow": "Giá: Cao đến thấp",
+    "sortLowHigh": "Giá: Thấp đến cao",
+    "exportCsv": "Xuất: CSV",
+    "results": "{count} kết quả",
+    "noResults": "Không tìm thấy item nào.",
+    "colOffer": "Giá mua",
+    "colYoupin": "Youpin",
+    "colRate": "Tỉ giá",
+    "cached": "Đã lưu",
+    "loading": "Đang tải bảng giá…"
+  },
+  "modal": {
+    "title": "Tóm tắt",
+    "selectedForSale": "{count} item đã chọn để bán.",
+    "marketPrice": "Giá thị trường",
+    "totalOffer": "Tổng báo giá",
+    "close": "Đóng"
+  }
+}

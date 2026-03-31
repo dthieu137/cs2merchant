@@ -1,0 +1,74 @@
+{
+  "sidebar": {
+    "brand": "CS2 Price",
+    "balance": "Balance",
+    "user": "User",
+    "logOut": "Log Out"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "sellSkins": "Sell Skins",
+    "sales": "Sales",
+    "priceList": "Price List",
+    "wallet": "Wallet",
+    "payouts": "Payouts",
+    "settings": "Settings"
+  },
+  "input": {
+    "title": "Sell Your Skins",
+    "description": "Enter a Steam trade URL to see what items you can sell.",
+    "tradeUrlLabel": "Steam Trade URL",
+    "tradeUrlPlaceholder": "https://steamcommunity.com/tradeoffer/new/?partner=...&token=...",
+    "saveDefault": "Save as my default trade URL",
+    "getQuote": "Get Quote"
+  },
+  "results": {
+    "tab": "Quoted Sale",
+    "title": "Select Items",
+    "subtitle": "Choose which items you want to sell.",
+    "back": "Back",
+    "exportCsv": "Export: CSV",
+    "noItems": "No accepted items",
+    "noItemsDesc": "None of the items in this trade URL are currently accepted.",
+    "searchPlaceholder": "Search items...",
+    "sortHighLow": "Price: High to Low",
+    "sortLowHigh": "Price: Low to High",
+    "deselectAll": "Deselect All",
+    "noSearchResults": "No items match your search.",
+    "itemsSelected": "items selected",
+    "marketPrice": "Market Price",
+    "totalOffer": "Total Offer",
+    "continue": "Continue"
+  },
+  "table": {
+    "image": "Image",
+    "item": "Item",
+    "offer": "Offer",
+    "market": "Market",
+    "notEligible": "Not eligible"
+  },
+  "pricingList": {
+    "title": "Price List",
+    "subtitle": "Browse current deposit prices for all available items.",
+    "searchPlaceholder": "Search items...",
+    "sortNameAsc": "Name: A → Z",
+    "sortNameDesc": "Name: Z → A",
+    "sortHighLow": "Price: High to Low",
+    "sortLowHigh": "Price: Low to High",
+    "exportCsv": "Export: CSV",
+    "results": "{count} results",
+    "noResults": "No items match your search.",
+    "colOffer": "Offer Price",
+    "colYoupin": "Youpin",
+    "colRate": "Rate",
+    "cached": "Cached",
+    "loading": "Loading price list…"
+  },
+  "modal": {
+    "title": "Sale Summary",
+    "selectedForSale": "{count} item selected for sale. | {count} items selected for sale.",
+    "marketPrice": "Market Price",
+    "totalOffer": "Total Offer",
+    "close": "Close"
+  }
+}
