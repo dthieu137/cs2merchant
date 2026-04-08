@@ -27,7 +27,7 @@ export default defineNuxtConfig({
   runtimeConfig: {
     public: {
       apiBase: 'https://api.cs2merchant.com',
-      rmbVndRate: 4000
+      rmbVndRate: process.env.RMB_VND_RATE || '4000'
     }
   },
   css: ['~/assets/css/main.css']

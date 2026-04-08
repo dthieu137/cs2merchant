@@ -18,7 +18,7 @@ function centsToVnd(cents: number): string {
 }
 
 function offerToVnd(cents: number): string {
-    return centsToVnd(cents * 0.985);
+    return centsToVnd(cents * 0.972);
 }
 
 const config = useRuntimeConfig();
@@ -27,7 +27,7 @@ const rmbVndRate = computed(() => Number(config.public.rmbVndRate) || 4000);
 function rate(item: QuoteItem): string {
     if (!item.marketAmountCents || !item.offerAmountCents) return "—";
     return Math.round(
-        ((item.offerAmountCents * 0.985) / item.marketAmountCents) *
+        ((item.offerAmountCents * 0.972) / item.marketAmountCents) *
             rmbVndRate.value,
     ).toLocaleString("vi-VN");
 }
@@ -63,7 +63,13 @@ const tableItems = computed<QuoteItem[]>(() => {
               i.name.toLowerCase().includes(store.searchQuery.toLowerCase()),
           )
         : ineligible;
-    return [...store.filteredItems, ...searched];
+    const selected = store.filteredItems.filter((i) =>
+        store.selectedItems.has(i.assetId),
+    );
+    const unselected = store.filteredItems.filter(
+        (i) => !store.selectedItems.has(i.assetId),
+    );
+    return [...selected, ...unselected, ...searched];
 });
 
 // ─── Sort label ───────────────────────────────────────────────────────────────

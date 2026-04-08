@@ -171,6 +171,7 @@ function exportCsv(): void {
 <template>
     <div class="flex flex-col h-full overflow-hidden">
         <!-- Static top section -->
+        {{ rmbVndRate }}
         <div class="flex-shrink-0 px-8 pt-6 pb-3">
             <!-- Header -->
             <div class="mb-6">
